@@ -1,0 +1,2 @@
+# emosynth
+chat with ai
